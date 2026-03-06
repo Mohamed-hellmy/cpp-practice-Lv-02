@@ -1,0 +1,3 @@
+﻿  Dynamic Memory Allocation.cpp
+C:\Users\moham\Desktop\C++ Courses\C++\Dynamic Memory Allocation\Dynamic Memory Allocation\Dynamic Memory Allocation.cpp(14,10): warning C4305: '=': truncation from 'double' to 'float'
+  Dynamic Memory Allocation.vcxproj -> C:\Users\moham\Desktop\C++ Courses\C++\Dynamic Memory Allocation\x64\Debug\Dynamic Memory Allocation.exe

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Making_Library_Practice/Making_Library_Practice.vcxproj" />
+</Solution>

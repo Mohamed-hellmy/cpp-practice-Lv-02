@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Making_Library_Practice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20303182-78B3-49FD-891A-6480CB5C1D2A}|Making_Library_Practice\\Making_Library_Practice.vcxproj|C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Making_Library_Practice\\Making_Library_Practice\\Making_Library_Practice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{20303182-78B3-49FD-891A-6480CB5C1D2A}|Making_Library_Practice\\Making_Library_Practice.vcxproj|solutionrelative:Making_Library_Practice\\Making_Library_Practice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20303182-78B3-49FD-891A-6480CB5C1D2A}|Making_Library_Practice\\Making_Library_Practice.vcxproj|C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Making_Library_Practice\\Making_Library_Practice\\InputLib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{20303182-78B3-49FD-891A-6480CB5C1D2A}|Making_Library_Practice\\Making_Library_Practice.vcxproj|solutionrelative:Making_Library_Practice\\InputLib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20303182-78B3-49FD-891A-6480CB5C1D2A}|Making_Library_Practice\\Making_Library_Practice.vcxproj|C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Making_Library_Practice\\Making_Library_Practice\\PrintLib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{20303182-78B3-49FD-891A-6480CB5C1D2A}|Making_Library_Practice\\Making_Library_Practice.vcxproj|solutionrelative:Making_Library_Practice\\PrintLib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PrintLib.h",
+              "DocumentMoniker": "C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Making_Library_Practice\\Making_Library_Practice\\PrintLib.h",
+              "RelativeDocumentMoniker": "Making_Library_Practice\\PrintLib.h",
+              "ToolTip": "C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Making_Library_Practice\\Making_Library_Practice\\PrintLib.h",
+              "RelativeToolTip": "Making_Library_Practice\\PrintLib.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-16T09:15:59.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InputLib.h",
+              "DocumentMoniker": "C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Making_Library_Practice\\Making_Library_Practice\\InputLib.h",
+              "RelativeDocumentMoniker": "Making_Library_Practice\\InputLib.h",
+              "ToolTip": "C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Making_Library_Practice\\Making_Library_Practice\\InputLib.h",
+              "RelativeToolTip": "Making_Library_Practice\\InputLib.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-16T09:11:16.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Making_Library_Practice.cpp",
+              "DocumentMoniker": "C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Making_Library_Practice\\Making_Library_Practice\\Making_Library_Practice.cpp",
+              "RelativeDocumentMoniker": "Making_Library_Practice\\Making_Library_Practice.cpp",
+              "ToolTip": "C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Making_Library_Practice\\Making_Library_Practice\\Making_Library_Practice.cpp",
+              "RelativeToolTip": "Making_Library_Practice\\Making_Library_Practice.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-16T09:10:39.678Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

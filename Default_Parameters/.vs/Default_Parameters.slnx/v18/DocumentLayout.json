@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\cpp-problem-solvimg-level 3\\Default_Parameters\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA478118-B0F2-467A-8429-75886B158941}|Default_Parameters\\Default_Parameters.vcxproj|C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\cpp-problem-solvimg-level 3\\Default_Parameters\\Default_Parameters\\Default_Parameters.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AA478118-B0F2-467A-8429-75886B158941}|Default_Parameters\\Default_Parameters.vcxproj|solutionrelative:Default_Parameters\\Default_Parameters.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default_Parameters.cpp",
+              "DocumentMoniker": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\cpp-problem-solvimg-level 3\\Default_Parameters\\Default_Parameters\\Default_Parameters.cpp",
+              "RelativeDocumentMoniker": "Default_Parameters\\Default_Parameters.cpp",
+              "ToolTip": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\cpp-problem-solvimg-level 3\\Default_Parameters\\Default_Parameters\\Default_Parameters.cpp",
+              "RelativeToolTip": "Default_Parameters\\Default_Parameters.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T11:51:02.324Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

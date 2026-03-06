@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\C\u002B\u002B\\String Methods\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10615A94-9FF2-4B60-8DAC-3D9AD70B5C93}|String Methods\\String Methods.vcxproj|C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\C\u002B\u002B\\String Methods\\String Methods\\String Methods.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10615A94-9FF2-4B60-8DAC-3D9AD70B5C93}|String Methods\\String Methods.vcxproj|solutionrelative:String Methods\\String Methods.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "String Methods.cpp",
+              "DocumentMoniker": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\C\u002B\u002B\\String Methods\\String Methods\\String Methods.cpp",
+              "RelativeDocumentMoniker": "String Methods\\String Methods.cpp",
+              "ToolTip": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\C\u002B\u002B\\String Methods\\String Methods\\String Methods.cpp",
+              "RelativeToolTip": "String Methods\\String Methods.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAQwCwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-25T12:53:42.037Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

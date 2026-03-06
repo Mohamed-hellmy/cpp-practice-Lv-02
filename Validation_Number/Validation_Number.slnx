@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Validation_Number/Validation_Number.vcxproj" Id="0749ff72-81cf-44c9-9513-f94b2db32488" />
+</Solution>

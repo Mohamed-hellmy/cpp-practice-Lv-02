@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Banking practice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41E1B0D8-8233-4E14-83C9-78C458D28A79}|Banking practice\\Banking practice.vcxproj|C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Banking practice\\Banking practice\\Banking practice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{41E1B0D8-8233-4E14-83C9-78C458D28A79}|Banking practice\\Banking practice.vcxproj|solutionrelative:Banking practice\\Banking practice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Banking practice.cpp",
+              "DocumentMoniker": "C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Banking practice\\Banking practice\\Banking practice.cpp",
+              "RelativeDocumentMoniker": "Banking practice\\Banking practice.cpp",
+              "ToolTip": "C:\\Users\\moham\\Desktop\\C\u002B\u002B\\Banking practice\\Banking practice\\Banking practice.cpp",
+              "RelativeToolTip": "Banking practice\\Banking practice.cpp",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-29T10:49:23.384Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

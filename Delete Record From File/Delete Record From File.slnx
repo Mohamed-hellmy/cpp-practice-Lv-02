@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Delete Record From File/Delete Record From File.vcxproj" Id="06793662-5ea0-4ca6-932e-7f13b667c52a" />
+</Solution>

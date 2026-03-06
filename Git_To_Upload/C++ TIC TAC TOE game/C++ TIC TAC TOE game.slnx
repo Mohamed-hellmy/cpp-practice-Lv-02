@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="C++ TIC TAC TOE game/C++ TIC TAC TOE game.vcxproj" />
+</Solution>

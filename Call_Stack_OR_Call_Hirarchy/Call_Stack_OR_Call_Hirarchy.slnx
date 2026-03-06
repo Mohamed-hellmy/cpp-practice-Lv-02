@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Call_Stack_OR_Call_Hirarchy/Call_Stack_OR_Call_Hirarchy.vcxproj" />
+</Solution>

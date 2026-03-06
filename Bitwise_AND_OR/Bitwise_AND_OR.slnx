@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Bitwise_AND_OR/Bitwise_AND_OR.vcxproj" />
+</Solution>

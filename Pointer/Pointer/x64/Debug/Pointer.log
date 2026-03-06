@@ -1,0 +1,4 @@
+﻿  Pointer.cpp
+C:\Users\moham\Desktop\C++ Courses\C++\Pointer\Pointer\Pointer.cpp(47,24): warning C4305: '=': truncation from '__int64' to 'int'
+C:\Users\moham\Desktop\C++ Courses\C++\Pointer\Pointer\Pointer.cpp(47,24): warning C4309: '=': truncation of constant value
+  Pointer.vcxproj -> C:\Users\moham\Desktop\C++ Courses\C++\Pointer\x64\Debug\Pointer.exe

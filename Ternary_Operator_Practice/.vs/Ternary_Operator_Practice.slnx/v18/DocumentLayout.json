@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\cpp-problem-solvimg-level 3\\Ternary_Operator_Practice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74414C4E-A8BA-40D4-BB97-B5E19B4937A1}|Ternary_Operator_Practice\\Ternary_Operator_Practice.vcxproj|C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\cpp-problem-solvimg-level 3\\Ternary_Operator_Practice\\Ternary_Operator_Practice\\Ternary_Operator_Practice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{74414C4E-A8BA-40D4-BB97-B5E19B4937A1}|Ternary_Operator_Practice\\Ternary_Operator_Practice.vcxproj|solutionrelative:Ternary_Operator_Practice\\Ternary_Operator_Practice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ternary_Operator_Practice.cpp",
+              "DocumentMoniker": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\cpp-problem-solvimg-level 3\\Ternary_Operator_Practice\\Ternary_Operator_Practice\\Ternary_Operator_Practice.cpp",
+              "RelativeDocumentMoniker": "Ternary_Operator_Practice\\Ternary_Operator_Practice.cpp",
+              "ToolTip": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\cpp-problem-solvimg-level 3\\Ternary_Operator_Practice\\Ternary_Operator_Practice\\Ternary_Operator_Practice.cpp",
+              "RelativeToolTip": "Ternary_Operator_Practice\\Ternary_Operator_Practice.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T11:54:15.18Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

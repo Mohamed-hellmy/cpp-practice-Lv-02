@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\C\u002B\u002B\\TesT Write Read File\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8FE117-E72C-4732-9813-C5475D29D6FD}|TesT Write Read File\\TesT Write Read File.vcxproj|C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\C\u002B\u002B\\TesT Write Read File\\TesT Write Read File\\TesT Write Read File.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6F8FE117-E72C-4732-9813-C5475D29D6FD}|TesT Write Read File\\TesT Write Read File.vcxproj|solutionrelative:TesT Write Read File\\TesT Write Read File.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TesT Write Read File.cpp",
+              "DocumentMoniker": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\C\u002B\u002B\\TesT Write Read File\\TesT Write Read File\\TesT Write Read File.cpp",
+              "RelativeDocumentMoniker": "TesT Write Read File\\TesT Write Read File.cpp",
+              "ToolTip": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\C\u002B\u002B\\TesT Write Read File\\TesT Write Read File\\TesT Write Read File.cpp",
+              "RelativeToolTip": "TesT Write Read File\\TesT Write Read File.cpp",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAqwIMAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-26T21:09:09.408Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

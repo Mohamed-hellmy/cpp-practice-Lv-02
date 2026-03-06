@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Dynamic Memory Allocation/Dynamic Memory Allocation.vcxproj" />
+</Solution>

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Load File To Vector/Load File To Vector.vcxproj" Id="4f9c4fae-dbc1-442a-b648-fc00f12fa37a" />
+</Solution>

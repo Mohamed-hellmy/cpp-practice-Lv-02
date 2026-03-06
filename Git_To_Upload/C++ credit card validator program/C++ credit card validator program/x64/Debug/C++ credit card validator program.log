@@ -1,0 +1,4 @@
+﻿  C++ credit card validator program.cpp
+C:\Users\moham\Desktop\C++\C++ credit card validator program\C++ credit card validator program\C++ credit card validator program.cpp(14,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\moham\Desktop\C++\C++ credit card validator program\C++ credit card validator program\C++ credit card validator program.cpp(26,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  C++ credit card validator program.vcxproj -> C:\Users\moham\Desktop\C++\C++ credit card validator program\x64\Debug\C++ credit card validator program.exe

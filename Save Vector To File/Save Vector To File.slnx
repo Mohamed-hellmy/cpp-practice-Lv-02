@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Save Vector To File/Save Vector To File.vcxproj" Id="a2e9f16b-3eda-4d9b-96a1-3fd583473e14" />
+</Solution>

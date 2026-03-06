@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\cpp-problem-solvimg-level 3\\Call_Stack_OR_Call_Hirarchy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAE301F-A4F7-4346-A0B3-65A081A11D9F}|Call_Stack_OR_Call_Hirarchy\\Call_Stack_OR_Call_Hirarchy.vcxproj|C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\cpp-problem-solvimg-level 3\\Call_Stack_OR_Call_Hirarchy\\Call_Stack_OR_Call_Hirarchy\\Call_Stack_OR_Call_Hirarchy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5CAE301F-A4F7-4346-A0B3-65A081A11D9F}|Call_Stack_OR_Call_Hirarchy\\Call_Stack_OR_Call_Hirarchy.vcxproj|solutionrelative:Call_Stack_OR_Call_Hirarchy\\Call_Stack_OR_Call_Hirarchy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Call_Stack_OR_Call_Hirarchy.cpp",
+              "DocumentMoniker": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\cpp-problem-solvimg-level 3\\Call_Stack_OR_Call_Hirarchy\\Call_Stack_OR_Call_Hirarchy\\Call_Stack_OR_Call_Hirarchy.cpp",
+              "RelativeDocumentMoniker": "Call_Stack_OR_Call_Hirarchy\\Call_Stack_OR_Call_Hirarchy.cpp",
+              "ToolTip": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\cpp-problem-solvimg-level 3\\Call_Stack_OR_Call_Hirarchy\\Call_Stack_OR_Call_Hirarchy\\Call_Stack_OR_Call_Hirarchy.cpp",
+              "RelativeToolTip": "Call_Stack_OR_Call_Hirarchy\\Call_Stack_OR_Call_Hirarchy.cpp",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T11:49:30.892Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

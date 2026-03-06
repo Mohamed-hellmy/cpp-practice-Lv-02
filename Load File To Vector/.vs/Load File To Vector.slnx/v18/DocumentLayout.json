@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\C\u002B\u002B\\Load File To Vector\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9C4FAE-DBC1-442A-B648-FC00F12FA37A}|Load File To Vector\\Load File To Vector.vcxproj|C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\C\u002B\u002B\\Load File To Vector\\Load File To Vector\\Load File To Vector.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4F9C4FAE-DBC1-442A-B648-FC00F12FA37A}|Load File To Vector\\Load File To Vector.vcxproj|solutionrelative:Load File To Vector\\Load File To Vector.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Load File To Vector.cpp",
+              "DocumentMoniker": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\C\u002B\u002B\\Load File To Vector\\Load File To Vector\\Load File To Vector.cpp",
+              "RelativeDocumentMoniker": "Load File To Vector\\Load File To Vector.cpp",
+              "ToolTip": "C:\\Users\\moham\\Desktop\\C\u002B\u002B Courses\\C\u002B\u002B\\Load File To Vector\\Load File To Vector\\Load File To Vector.cpp*",
+              "RelativeToolTip": "Load File To Vector\\Load File To Vector.cpp*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAUwB4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-26T14:07:03.728Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
